@@ -5,7 +5,7 @@ from scenarios import generate_random_state
 #from score_based_rules import evaluate_rules
 from optimization_rules import evaluate_expert_policy
 
-def main(): 
+def main():
     dataset = []
     
     for i in range(100):
