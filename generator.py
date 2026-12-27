@@ -38,7 +38,7 @@ def main():
     print("="*40)
     ##################################
 
-    with open("data/scenarios.json", "w") as f:
+    with open("data/scenarios.json", "w") as f: 
         json.dump(dataset, f, indent=4)
         
     print(f"Successfully generated 100 scenarios in data/scenarios.json")
