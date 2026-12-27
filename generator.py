@@ -2,7 +2,7 @@
 import json
 from scenarios import generate_random_state
 #from rules import evaluate_rules
-#from score_based_rules import evaluate_rules
+#from score_based_rules import evaluate_rules 
 from optimization_rules import evaluate_expert_policy
 
 def main():
